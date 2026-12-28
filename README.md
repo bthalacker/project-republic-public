@@ -16,9 +16,9 @@ The long-term goal is to let anyone explore the consequences of their own polici
 
 ## Current development
 
-As of December 21, 2026, the private development branch contains a preliminary Control Room prototype, policy and scenario management, fiscal accounting, historical fiscal data, forecasting and backtesting, controlled fiscal experiments, and a knowledge registry. The consolidated development checkpoint reports ten passing automated regression scripts. Interface tests use mocks. Real-browser validation and full independent model qualification remain pending.
+As of December 28, 2026, private development includes versioned demographic, labor, macroeconomic, trade, fiscal, payroll and retirement accounting models connected through a deterministic scenario framework. Initial national-scale taxation and retirement comparisons are implemented, including explicit spending constraints and infeasibility reporting. The engineering checkpoint reports 55 passing automated regression scripts. Selected simulations have been independently reproduced; integration safeguards still require hardening.
 
-Republic cannot yet reliably predict national outcomes. Current policy experiments use explicit hypothetical fiscal effects, not established causal estimates.
+Republic cannot yet reliably predict national outcomes. Current scenarios are exploratory accounting under documented assumptions, not validated forecasts. The interactive governance experience and real-browser qualification remain in development.
 
 ## Long-term vision
 
