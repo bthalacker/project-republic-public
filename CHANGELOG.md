@@ -1,5 +1,15 @@
 # Development journal
 
+## December 28, 2026: Integrated socioeconomic accounting checkpoint
+
+- Added versioned demographic, labor, macroeconomic and international trade accounting foundations.
+- Added reproducible national-scale taxation comparisons, calendar-year fiscal evidence and explicit protected-spending constraints.
+- Added payroll, voluntary retirement-account and transition-funding accounting with initial national integration.
+- The engineering checkpoint reports 55 passing regression scripts and registry validation. Independent review reproduced 26 combined configurations with 1,320 matching output comparisons; safeguard corrections remain pending.
+- Next focus: evidence-based economic behavior and feedback, followed by living-standard indicators and interactive governance.
+
+These are private engineering accomplishments, not a public software release or validated policy forecast.
+
 ## December 21, 2026: Initial public documentation checkpoint
 
 This entry summarizes private development progress. It does not represent a public software release.
