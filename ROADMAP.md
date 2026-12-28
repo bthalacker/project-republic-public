@@ -1,25 +1,23 @@
 # Roadmap
 
-The following phases describe intended development, not release commitments. Expansion depends on evidence and independent validation.
+These milestones describe the intended private Alpha scope, not release commitments. Progress depends on evidence, engineering and independent review.
 
-| Phase | Scope | Status |
+| Milestone | Objective | Current status |
 | --- | --- | --- |
-| 1 | Governance charter, policy records and research framework | Foundation documented; ongoing |
-| 2 | Versioned policy, scenario and knowledge registries | Preliminary implementation |
-| 3 | Fiscal accounting, historical comparisons and forecast benchmarks | Preliminary implementation |
-| 4 | Controlled fiscal interventions, sensitivity cases and stress testing | Preliminary implementation |
-| 5 | Browser qualification, data reconciliation and independent model validation | Next priority |
-| 6 | Domain-specific socioeconomic models and cross-department relationships | Planned |
-| 7 | Integrated national scenarios, comparative institutions and geographic dashboards | Proposed |
-| 8 | International links, global simulation and geopolitical stress scenarios | Proposed |
-| 9 | Public interactive simulation platform | Proposed |
+| Simulation foundation | Versioned evidence, policies and reproducible execution | Initial engineering complete |
+| Population and employment | Demographic and labor accounting | Initial engineering complete |
+| Economy and trade | GDP, income and international trade accounting | Initial engineering complete |
+| Taxation, spending and debt | Compare fiscal alternatives and constraints | Initial engineering complete |
+| Payroll and retirement | Contribution changes, obligations and private accounts | Integrated; review corrections pending |
+| Economic behavior and feedback | Evidence-based price, production and labor responses | Next |
+| Domestic living standards | Household conditions and distributional indicators | Planned |
+| AI government and advisory workflows | Traceable policy critique and decision support | Planned |
+| Interactive governance | User-controlled policies, time progression and branching | Planned |
+| Dashboards | Accessible views of evidence and outcomes | Interface foundation; expanded workflows planned |
+| Private Alpha qualification | End-to-end verification and documented limits | Planned |
 
-## Immediate priorities
+Initial engineering completion does not imply scientifically validated policy effects. The public repository remains a development journal. Public hosting and wider release require separate readiness decisions.
 
-Review the consolidated development checkpoint independently. Complete browser workflow and accessibility checks. Improve the fiscal evidence base and stock-flow reconciliation. Establish stronger forecast evaluation using appropriate data vintages and untouched evaluation periods. Continue policy research before adding causal effects to the simulation.
+## Longer-term research
 
-## Long-term research scope
-
-Economics, public finance, healthcare, education, criminal justice, public safety, agriculture, energy, environment, housing, infrastructure, defense, foreign affairs, demographics and technology are prospective research domains. Each requires its own evidence, assumptions, validation and integration checks. Geographic visuals and city development animations must derive from documented model outputs rather than invented results.
-
-Public participation, account management and hosting are deferred until the underlying models and application are sufficiently mature.
+Expand domestic policy coverage, comparative institutions, geographic models, international interactions and historical counterfactuals only as evidence and validation permit.
