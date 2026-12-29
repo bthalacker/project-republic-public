@@ -1,5 +1,14 @@
 # Development journal
 
+## December 29, 2026: Historical exposure evidence checkpoint
+
+- Corrected remaining reported price and purchasing-power numerical boundary cases; independent retests passed.
+- Independently checked three preserved official-source workbooks, including 108 comparisons of selected cells, headers, classifications and worksheet lists; 21 derived ratios and margin calculations matched exactly.
+- Froze a limited retrospective evaluation design. Price observations, tariff coverage and classification mapping remain blockers; no historical prediction or causal outcome has been produced.
+- Engineering reports 58 passing regression scripts and registry validation.
+
+No public software release or validated national forecast is claimed.
+
 ## December 28, 2026: Price evaluation foundation
 
 - Hardened delayed tariff inputs, component-price validation and matched baseline timing; prior reported defects passed independent retesting.
