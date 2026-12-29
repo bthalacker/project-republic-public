@@ -16,7 +16,7 @@ The long-term goal is to let anyone explore the consequences of their own polici
 
 ## Current development
 
-As of December 28, 2026, private development includes versioned demographic, labor, macroeconomic, trade, fiscal, payroll and retirement accounting models connected through a deterministic scenario framework. Initial national-scale taxation and retirement comparisons are implemented, including explicit spending constraints and infeasibility reporting. The engineering checkpoint reports 55 passing automated regression scripts. Selected simulations have been independently reproduced; integration safeguards still require hardening.
+As of December 28, 2026, private development includes versioned demographic, labor, macroeconomic, trade, fiscal, payroll and retirement accounting models connected through a deterministic scenario framework. Initial national-scale taxation and retirement comparisons are implemented, including explicit spending constraints and infeasibility reporting. Retirement integration safeguards have passed targeted independent review. An initial standalone consumer-price mechanism is implemented and undergoing hardening and exposure-data research. The engineering checkpoint reports 56 passing automated regression scripts.
 
 Republic cannot yet reliably predict national outcomes. Current scenarios are exploratory accounting under documented assumptions, not validated forecasts. The interactive governance experience and real-browser qualification remain in development.
 
