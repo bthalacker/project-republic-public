@@ -10,15 +10,15 @@ Reviewed December 28, 2026. This summarizes private engineering progress, not a 
 | Macroeconomic accounting and trade | Initial integrated models | Historical benchmarks and exploratory scenarios |
 | Taxation, spending and debt | Integrated | Reproducible illustrative scenarios and fiscal constraints |
 | Payroll and retirement | Initial integrated models | Combined scenarios reproduced; previously identified safeguards corrected and independently retested |
-| Economic behavior and living standards | Standalone price mechanism, purchasing-power comparison and benchmark evaluator | Earlier numerical safeguards independently retested; selected source cells independently checked; valuation and historical evaluation pending |
+| Economic behavior and living standards | Standalone price, purchasing-power, historical evaluation and capacity-limited manufacturing mechanisms | Selected source data and synthetic arithmetic independently checked; classification, valuation and empirical validation pending |
 | AI governance and interactive dashboards | Early interface foundation | Full workflows and browser validation pending |
 | Public software | Not released | Documentation showcase only |
 
-The latest private engineering checkpoint reports **58 passing regression scripts** and knowledge-registry validation. Separate Control Room reviews reproduced 26 combined accounting configurations across 66 annual periods, with 1,320 matching output comparisons, and checked 108 workbook comparisons plus 21 derived exposure and margin calculations against selected source records. That review did not rerun the full regression suite, verify all original source hashes, or establish predictive validity.
+The latest private engineering checkpoint reports **59 passing regression scripts** and knowledge-registry validation. Separate Control Room reviews reproduced 26 combined accounting configurations across 66 annual periods, with 1,320 matching output comparisons, and checked 108 workbook comparisons plus 21 derived exposure and margin calculations against selected source records. The latest review also matched 648 preserved BLS and Federal Reserve source fields and 948 synthetic manufacturing and border-price calculations. These reviews did not rerun the full regression suite, verify all original source hashes, or establish predictive validity.
 
 ## Next steps
 
-Complete price-series and tariff-concordance matching and evaluate narrowly scoped economic feedback, then develop household living-standard indicators and interactive governance workflows. Preserve the distinction between engineering verification and empirical model qualification.
+Audit product concordances, harden numerical boundaries and develop capacity-limited and household economic feedback, then develop household living-standard indicators and interactive governance workflows. Preserve the distinction between engineering verification and empirical model qualification.
 
 ## Open limitations
 
