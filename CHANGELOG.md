@@ -1,5 +1,14 @@
 # Development journal
 
+## December 28, 2026: Price evaluation foundation
+
+- Hardened delayed tariff inputs, component-price validation and matched baseline timing; prior reported defects passed independent retesting.
+- Added matched purchasing-power comparison and fixed-origin historical benchmark evaluation components.
+- Preserved official-source input-output and consumption bridge workbooks for exposure research; source-cell and valuation audits remain open.
+- Engineering reports 57 passing regression scripts and registry validation. Independent arithmetic checks covered 48 illustrative parameter cases and 240 comparisons. Remaining numerical boundary cases and empirical validation are open.
+
+This checkpoint does not establish national inflation forecasts or a public application release.
+
 ## December 28, 2026: Retirement safeguards and initial price mechanism
 
 - Corrected retirement-protection and funding-allocation safeguards. Independent replay reproduced all 26 preserved combined scenarios across 66 annual periods, with 1,320 matching output comparisons.
