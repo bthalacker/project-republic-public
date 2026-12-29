@@ -1,5 +1,13 @@
 # Development journal
 
+## December 28, 2026: Retirement safeguards and initial price mechanism
+
+- Corrected retirement-protection and funding-allocation safeguards. Independent replay reproduced all 26 preserved combined scenarios across 66 annual periods, with 1,320 matching output comparisons.
+- Added a standalone fixed-basket tariff-price accounting mechanism. It separates consumer import exposure and imported production-input exposure; it is not an aggregate inflation forecast.
+- Engineering reports 56 passing regression scripts and knowledge-registry validation. Independent numerical checks passed for 48 illustrative price configurations; validation of input boundaries, timing and exposure evidence remains open.
+
+No public software release or empirically validated policy prediction is claimed.
+
 ## December 28, 2026: Integrated socioeconomic accounting checkpoint
 
 - Added versioned demographic, labor, macroeconomic and international trade accounting foundations.
