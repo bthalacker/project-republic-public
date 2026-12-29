@@ -1,5 +1,14 @@
 # Development journal
 
+## December 29, 2026: Historical evidence and manufacturing foundation
+
+- Preserved official historical monthly price and manufacturing observations and annual product concordance workbooks. Independent review matched 648 source values and metadata fields against preserved records.
+- Distinguished historical-origin forecasts from revised-data and conditional retrospective evaluations. Product-level matching remains incomplete; no historical causal or forecast-accuracy result is claimed.
+- Implemented a standalone tariff-exclusive to duty-inclusive price comparison and capacity-limited manufacturing substitution mechanism. Independent checks covered 156 synthetic configurations and 948 arithmetic comparisons; additional numerical safeguards and valuation review remain open.
+- Engineering reports 59 passing regression scripts and registry validation.
+
+This remains a private engineering checkpoint, not a public software release.
+
 ## December 29, 2026: Historical exposure evidence checkpoint
 
 - Corrected remaining reported price and purchasing-power numerical boundary cases; independent retests passed.
