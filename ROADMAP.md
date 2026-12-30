@@ -9,7 +9,7 @@ These milestones describe the intended private Alpha scope, not release commitme
 | Economy and trade | GDP, income and international trade accounting | Initial engineering complete |
 | Taxation, spending and debt | Compare fiscal alternatives and constraints | Initial engineering complete |
 | Payroll and retirement | Contribution changes, obligations and private accounts | Initial engineering complete; empirical qualification pending |
-| Economic behavior and feedback | Evidence-based price, production and labor responses | Active; price and capacity-limited manufacturing foundations, product mapping pending |
+| Economic behavior and feedback | Evidence-based price, production and labor responses | Active; initial matched manufacturing and household comparison, hardening and empirical qualification pending |
 | Domestic living standards | Household conditions and distributional indicators | Planned |
 | AI government and advisory workflows | Traceable policy critique and decision support | Planned |
 | Interactive governance | User-controlled policies, time progression and branching | Planned |
