@@ -10,15 +10,15 @@ Reviewed December 28, 2026. This summarizes private engineering progress, not a 
 | Macroeconomic accounting and trade | Initial integrated models | Historical benchmarks and exploratory scenarios |
 | Taxation, spending and debt | Integrated | Reproducible illustrative scenarios and fiscal constraints |
 | Payroll and retirement | Initial integrated models | Combined scenarios reproduced; previously identified safeguards corrected and independently retested |
-| Economic behavior and living standards | Initial integrated manufacturing and illustrative household response comparison | Selected source data and synthetic arithmetic independently checked; state-basis and recurring labor-demand safeguards and empirical validation pending |
+| Economic behavior and living standards | Integrated manufacturing and household response comparison with sensitivity analysis | State-basis continuity and recurring labor-demand safeguards independently retested; delayed-state validation and empirical qualification pending |
 | AI governance and interactive dashboards | Early interface foundation | Full workflows and browser validation pending |
 | Public software | Not released | Documentation showcase only |
 
-The latest private engineering checkpoint reports **61 passing regression scripts** and knowledge-registry validation. Separate Control Room reviews reproduced 26 combined accounting configurations across 66 annual periods, with 1,320 matching output comparisons, and checked 108 workbook comparisons plus 21 derived exposure and margin calculations against selected source records. The latest review also matched 648 preserved BLS and Federal Reserve source fields and 948 synthetic manufacturing and border-price calculations. A subsequent review reproduced 162 saved-input manufacturing, price and household output comparisons across 12 annual paths/periods. These reviews did not rerun the full regression suite, verify all original source hashes, or establish predictive validity.
+The latest private engineering checkpoint reports **62 passing regression scripts** and knowledge-registry validation. Separate Control Room reviews reproduced 26 combined accounting configurations across 66 annual periods, with 1,320 matching output comparisons, and checked 108 workbook comparisons plus 21 derived exposure and margin calculations against selected source records. The latest review also matched 648 preserved BLS and Federal Reserve source fields and 948 synthetic manufacturing and border-price calculations. A subsequent review reproduced 162 saved-input manufacturing, price and household output comparisons across 12 annual paths/periods. The latest review matched 4,788 adapter and arithmetic comparisons across 252 saved-input annual path periods from seven sensitivity families. These reviews did not rerun the full regression suite, verify all original source hashes, or establish predictive validity.
 
 ## Next steps
 
-Harden manufacturing state compatibility and labor-demand accounting, evaluate response sensitivity and develop household living-standard indicators, then develop household living-standard indicators and interactive governance workflows. Preserve the distinction between engineering verification and empirical model qualification.
+Harden delayed manufacturing state, expose assumptions and supported outcomes in interactive comparisons, and begin household living-standard indicators, then develop household living-standard indicators and interactive governance workflows. Preserve the distinction between engineering verification and empirical model qualification.
 
 ## Open limitations
 
