@@ -1,5 +1,14 @@
 # Development journal
 
+## December 29, 2026: Household distribution and joint stress checkpoint
+
+- Hardened delayed manufacturing state, added a consistent-result interface foundation and preserved joint assumption-stress comparisons. Independent review reproduced 576 saved-input comparisons; interface consistency safeguards remain open.
+- Added synthetic household income, purchasing-power and weighted distribution calculations. Independent checks matched 90 calculations across 18 household configurations. Source calibration and compatible price/resource definitions remain open.
+- Preserved nine Census income and poverty source files, distinguishing original supplemental-poverty estimates from subsequent revisions. Source-cell normalization remains pending.
+- Engineering reports 63 passing regression scripts and knowledge-registry validation. These are exploratory engineering results, not validated national forecasts.
+
+No public software release is claimed.
+
 ## December 29, 2026: Economic feedback sensitivity checkpoint
 
 - Enforced manufacturing valuation continuity and distinguished incremental from recurring labor-hour requirements, including signed matched differences.
