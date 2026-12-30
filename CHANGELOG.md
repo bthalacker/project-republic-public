@@ -1,5 +1,14 @@
 # Development journal
 
+## December 29, 2026: Manufacturing and household feedback checkpoint
+
+- Added delayed, capacity-limited manufacturing integration with explicit constant-price conversion assumptions and an illustrative consumption, saving and labor-demand interface.
+- Preserved matched one- and five-year exploratory comparisons; GDP, actual employment and wage effects remain unmodeled.
+- Corrected previously identified historical classification and duty-price numerical boundaries. Independent saved-input review matched 162 output comparisons; valuation continuity and recurring labor-demand accounting need further safeguards.
+- Engineering reports 61 passing regression scripts and registry validation. Product concordance and empirical response qualification remain open.
+
+No public software release or validated policy forecast is claimed.
+
 ## December 29, 2026: Historical evidence and manufacturing foundation
 
 - Preserved official historical monthly price and manufacturing observations and annual product concordance workbooks. Independent review matched 648 source values and metadata fields against preserved records.
