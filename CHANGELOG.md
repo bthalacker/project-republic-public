@@ -1,5 +1,14 @@
 # Development journal
 
+## December 31, 2026: Income, poverty and housing accounting checkpoint
+
+- Hardened the result interface and household comparison metadata. Independent retesting rejected previously identified malformed inputs; additional interface consistency and precision safeguards remain open.
+- Independently checked 303 selected Census rows against seven preserved original workbooks, with 3,630 matching comparisons. Original and revised supplemental poverty observations remain separately identified.
+- Added synthetic poverty and housing-cost accounting; 620 independent synthetic accounting comparisons passed across the new and hardened components.
+- Engineering reports 64 passing regression scripts and knowledge-registry validation. National calibration, additional source auditing and empirical qualification remain open.
+
+No public software release or qualified national policy forecast is claimed.
+
 ## December 29, 2026: Household distribution and joint stress checkpoint
 
 - Hardened delayed manufacturing state, added a consistent-result interface foundation and preserved joint assumption-stress comparisons. Independent review reproduced 576 saved-input comparisons; interface consistency safeguards remain open.
